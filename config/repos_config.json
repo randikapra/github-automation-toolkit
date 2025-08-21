@@ -1,0 +1,9 @@
+{
+  "repositories": {
+    "vision-data-toolkit": {
+      "local_path": "/home/oshadi/research_workspace/vision-data-toolkit",
+      "github_url": "https://github.com/randikapra/vision-data-toolkit",
+      "auto_sync": true
+    }
+  }
+}
