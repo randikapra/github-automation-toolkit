@@ -4,6 +4,11 @@
       "local_path": "/home/oshadi/research_workspace/vision-data-toolkit",
       "github_url": "https://github.com/randikapra/vision-data-toolkit",
       "auto_sync": true
+    },
+    "github-automation-toolkit": {
+      "local_path": "/home/oshadi/research_workspace/github-automation-toolkit",
+      "github_url": "https://github.com/randikapra/github-automation-toolkit",
+      "auto_sync": true
     }
   }
 }
